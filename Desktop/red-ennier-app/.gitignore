@@ -1,0 +1,19 @@
+# Ignorar directorios del sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+dist/
+build/
+
+# Ignorar archivos del sistema
+*.log
+*.bak
+*.swp
+*.tmp
+
+# Ignorar archivos de configuración específicos del sistema
+ntuser.dat*
+*.regtrans-ms
+*.blf
